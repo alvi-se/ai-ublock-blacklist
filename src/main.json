@@ -1034,11 +1034,25 @@
             "references": [
                 "https://www.criptomania.it/exchange/coinbase/come-creare-piano-di-accumulo-bitcoin-coinbase/"
             ]
-         },
-         {
+        },
+        {
             "site": "boon.so",
-            "reason": "AI slop",
+            "reason": "AI app with AI slop blog",
             "references": []
+        },
+        {
+            "site": "ubos.tech",
+            "reason": "Organization with AI slop blog",
+            "references": [
+                "https://github.com/alvi-se/ai-ublock-blacklist/issues/89#issue-5545382444"
+            ]
+        },
+        {
+            "site": "chyshkala.com",
+            "reason": "Organization with AI slop blog",
+            "references": [
+                "https://github.com/alvi-se/ai-ublock-blacklist/issues/89#issue-5545382444"
+            ]
         }
     ]
 }
