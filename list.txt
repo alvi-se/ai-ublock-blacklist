@@ -214,6 +214,8 @@
 ||chyshkala.com^$doc,reason="Organization with AI slop blog"
 ||telectronichub.com^$doc,reason="AI slop"
 ||neutrino-energy.com^$doc,reason="AI slop"
+||finestrainformativa.com^$doc,reason="AI slop"
+||euwiki.it^$doc,reason="AI slop, abuse of wiki term"
 
 ! Reading file ./src/sheets/0.json
 ||techsslaash.com^$doc,reason="AI slop"
