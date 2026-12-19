@@ -1053,6 +1053,16 @@
             "references": [
                 "https://github.com/alvi-se/ai-ublock-blacklist/issues/89#issue-5545382444"
             ]
+        },
+        {
+            "site": "telectronichub.com",
+            "reason": "AI slop",
+            "references": []
+        },
+        {
+            "site": "neutrino-energy.com",
+            "reason": "AI slop",
+            "references": []
         }
     ]
 }
