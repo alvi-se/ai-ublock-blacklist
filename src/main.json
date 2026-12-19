@@ -1063,6 +1063,16 @@
             "site": "neutrino-energy.com",
             "reason": "AI slop",
             "references": []
+        },
+        {
+            "site": "finestrainformativa.com",
+            "reason": "AI slop",
+            "references": []
+        },
+        {
+            "site": "euwiki.it",
+            "reason": "AI slop, abuse of wiki term",
+            "references": []
         }
     ]
 }
