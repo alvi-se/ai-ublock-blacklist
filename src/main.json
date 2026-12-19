@@ -3,16 +3,6 @@
     "references": [],
     "sites": [
         {
-            "site": "telectronichub.com/",
-            "reason": "AI slop",
-            "references": []
-        },
-        {
-            "site": "neutrino-energy.com",
-            "reason": "AI slop",
-            "references": []
-        },
-        {
             "site": "soundscapehq.com",
             "reason": "AI slop",
             "references": []
@@ -1044,6 +1034,16 @@
             "references": [
                 "https://www.criptomania.it/exchange/coinbase/come-creare-piano-di-accumulo-bitcoin-coinbase/"
             ]
+        },
+        {
+            "site": "telectronichub.com",
+            "reason": "AI slop",
+            "references": []
+        },
+        {
+            "site": "neutrino-energy.com",
+            "reason": "AI slop",
+            "references": []
         }
     ]
 }
