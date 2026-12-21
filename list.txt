@@ -216,6 +216,7 @@
 ||neutrino-energy.com^$doc,reason="AI slop"
 ||finestrainformativa.com^$doc,reason="AI slop"
 ||euwiki.it^$doc,reason="AI slop, abuse of wiki term"
+||discovercameras.com^$doc,reason="AI slop"
 
 ! Reading file ./src/sheets/0.json
 ||techsslaash.com^$doc,reason="AI slop"

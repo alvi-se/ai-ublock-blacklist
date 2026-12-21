@@ -217,6 +217,7 @@ name: alvi-se/ai-ublock-blacklist
 *://*.neutrino-energy.com/*
 *://*.finestrainformativa.com/*
 *://*.euwiki.it/*
+*://*.discovercameras.com/*
 
 # Reading file ./src/sheets/0.json
 *://*.techsslaash.com/*
