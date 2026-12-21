@@ -1073,6 +1073,11 @@
             "site": "euwiki.it",
             "reason": "AI slop, abuse of wiki term",
             "references": []
+        },
+        {
+            "site": "discovercameras.com",
+            "reason": "AI slop",
+            "references": []
         }
     ]
 }
