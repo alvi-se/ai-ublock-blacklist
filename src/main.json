@@ -1078,6 +1078,11 @@
             "site": "discovercameras.com",
             "reason": "AI slop",
             "references": []
+        },
+        {
+            "site": "hellskitchenrecipes.com",
+            "reason": "AI generated images, suspected AI slop",
+            "references": []
         }
     ]
 }
